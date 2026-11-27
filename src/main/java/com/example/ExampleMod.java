@@ -28,3 +28,4 @@ public class ExampleMod implements ModInitializer {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}
 }
+public static final Block DUPLICATING_CRAFTING_TABLE = Registry.register(Registries.BLOCK, new Identifier(MOD_ID, "duplicating_crafting_table"), new Block(AbstractBlock.Settings.create()));
